@@ -34,7 +34,7 @@ Status: DONE in Pia
 
 Say:
 * `Play house music`
-* `Play RPR1`
+* `Play the station RPR1`
 
 Using:
 * Internet radio stations
