@@ -33,7 +33,7 @@ Help needed in the area of AI
 
 ## Structured output
 
-Let the LLM produce machine-readable and consistent output as JSON.
+Fine-tune/train the LLM to produce machine-readable and consistent output as JSON.
 
 ### Desired result
 E.g. "Find a hotel in Madrid" returns
