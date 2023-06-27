@@ -93,7 +93,8 @@ Status: DONE Partially in Pia
 
 ## TV
 
-Control your TV with voice.
+* Control your TV with voice commands
+* UI: Control the TV visually with a simple UI. (Shows after you issued a voice command to the TV. This allows follow-up commands, like switching channels or adjusting volume multiple times.)
 
 Device types:
 * Kodi
