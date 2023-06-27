@@ -1,15 +1,27 @@
 If you're a JavaScript frontend developer who is [well-versed in Svelte](https://learn.svelte.dev/tutorial/welcome-to-svelte), you can help create the built-in Parula apps for the most basic user tasks:
 
-## Stop watch
+
+## Clock
+
+Status: DONE Prototype
+* Show time
+* Stop watch
 
 ## TODO list and shopping list
 
-* DONE
+Status: DONE Prototype
 * Checklist
+
+## Weather
+
+* Show current weather: Temp, Humidity, Rain etc.
+* Show forecast for tomorrow and the coming days
+* Know the user's location
 
 ## Recipe
 
-* DONE partially
+Status: DONE Prototype
+
 * Search for recipe
 * Show recipe
   * Name, description, pictures
@@ -43,7 +55,7 @@ If you're a JavaScript frontend developer who is [well-versed in Svelte](https:/
 * Modify
 
 ## Calendar
-* Show upcoming appointments
+* Show upcoming appointments (DONE Partially in Pia)
 * Add appointment
   * Title
   * Date, time
@@ -61,3 +73,9 @@ If you're a JavaScript frontend developer who is [well-versed in Svelte](https:/
   * with subject
   * within a date range
 * Write email
+
+## Lights
+
+* DONE Partially in Pia
+
+## Smart home
