@@ -12,11 +12,45 @@ Status: DONE Prototype
 Status: DONE Prototype
 * Checklist
 
+## Music
+
+* Play the song
+* Control playback: Skip to next song, repeat, volume up/down etc.
+
+### Your music collection
+
+Status: DONE in Pia
+* Search for song or artist
+* Play more songs from the same artist
+
+Using:
+* mpd
+* Local music library
+* Can work completely offline
+
+### Radio
+
+Status: DONE in Pia
+
+Say:
+* `Play house music`
+* `Play RPR1`
+
+Using:
+* Internet radio stations
+* Including local radio stations close to the user
+* List of 1000s of radio stations, classified by their genre
+
 ## Weather
 
 * Show current weather: Temp, Humidity, Rain etc.
 * Show forecast for tomorrow and the coming days
 * Know the user's location
+
+## Wikipedia
+
+* Show Wikipedia articles with a nice, simplified UI
+* Download entire Wikipedia (5 GB) on device, for offline / fallback use
 
 ## Recipe
 
