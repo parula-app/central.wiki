@@ -137,7 +137,7 @@ Device types:
 
 ## Photos
 
-### Personal photos
+### Personal
 
 * Search for local photos
   * within a date range: `In Febuary`
@@ -147,10 +147,11 @@ Device types:
 Using:
 * Photos on your device
 
-### Photos on the web
+### Web
 
 * Search for photos on the web
-* Display photos
+* Show the photos, in a scrollable list
+* Open the site where the photo was found
 
 Using:
 * Search engine
