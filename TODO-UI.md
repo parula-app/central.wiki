@@ -7,7 +7,7 @@ Status: DONE Prototype
 * Show time
 * Stop watch
 
-## TODO list and shopping list
+## Shopping list and TODO list
 
 Status: DONE Prototype
 * Checklist
@@ -76,6 +76,17 @@ Status: DONE Prototype
 
 ## Lights
 
-* DONE Partially in Pia
+Status: DONE Partially in Pia
+
+* Turn on/off specific lights
+* Philips Hue
 
 ## Smart home
+
+* Connect to existing Open smart-home systems
+  * [OpenHAB](https://www.openhab.org/addons/ui/basic/)
+  * [HomeBridge](https://developers.homebridge.io/#/)
+  * ...
+* Voice control: Parula accepts voice commands to control devices connected to the smart home central
+* UI: Parula shows a virtual representation of your house, and the smart devices in each room, shows their state, and allows to change them
+* (Later) Information input: Changes in the smart devices are pushed from the smart home central into Parula, allowing automation on the Parula side. Parula allows to create routines using simple voice commands like: "When I come home, turn on the light in the hall way and the living room."
