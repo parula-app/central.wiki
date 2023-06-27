@@ -1,8 +1,8 @@
 # Welcome to the Parula project
 
-Together, let's build a digital assistant that works for us. Entirely Open Souce. Adaptable. Private.
+Together, let's build a digital assistant that works for us.
 
-Parula is [private](https://github.com/parula-app/central/wiki/Qualities#private), [powerful](https://github.com/parula-app/central/wiki/Qualities#powerful), [open](https://github.com/parula-app/central/wiki/Qualities#open) and free.
+Entirely [Open Souce](https://github.com/parula-app/central/wiki/Qualities#open). [Powerful](https://github.com/parula-app/central/wiki/Qualities#powerful). Adaptable. [Private](https://github.com/parula-app/central/wiki/Qualities#private).
 
 # TODO
 Here's how you can help:
