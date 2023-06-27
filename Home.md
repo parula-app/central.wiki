@@ -6,4 +6,5 @@ Together, let's build a digital assistant that works for us.
 Here's how you can help:
 * [AI developers](https://github.com/parula-app/central/wiki/TODO-AI)
 * [Android developers](https://github.com/parula-app/central/wiki/TODO-Android)
+* [JavaScript developers](https://github.com/parula-app/central/wiki/TODO-UI-Apps)
 * [Planning](https://github.com/parula-app/central/wiki/TODO-Planning)
