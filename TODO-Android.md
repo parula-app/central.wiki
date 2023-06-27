@@ -1,4 +1,4 @@
-# TODO for Android developers
+Help needed by Android developers
 
 ## App shell
 
