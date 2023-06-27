@@ -2,7 +2,7 @@
 
 Together, let's build a digital assistant that works for us.
 
-Entirely [Open Souce](https://github.com/parula-app/central/wiki/Qualities#open). [Powerful](https://github.com/parula-app/central/wiki/Qualities#powerful). Adaptable. [Private](https://github.com/parula-app/central/wiki/Qualities#private).
+Entirely [Open Souce](https://github.com/parula-app/central/wiki/Qualities#open) and adaptable. [Powerful](https://github.com/parula-app/central/wiki/Qualities#powerful). [Private](https://github.com/parula-app/central/wiki/Qualities#private).
 
 # TODO
 Here's how you can help:
