@@ -1,4 +1,4 @@
-If you're a JavaScript frontend developer who is [well-versed in Svelte](https://learn.svelte.dev/tutorial/welcome-to-svelte), you can help create the built-in Parula apps for the most basic user tasks:
+If you're a JavaScript frontend developer who is [well-versed in Svelte](https://learn.svelte.dev/tutorial/welcome-to-svelte), or can write connectors to backend services, you can help create the built-in Parula apps for the most basic user tasks:
 
 
 ## Clock
