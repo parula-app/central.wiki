@@ -108,26 +108,6 @@ Status: DONE Prototype
   * within a date range
 * Write email
 
-## Photos
-
-### Personal photos
-
-* Search for local photos
-  * within a date range: `In Febuary`
-* Show the photos, in a scrollable list
-* Open the photos app
-
-Using:
-* Photos on your device
-
-### Photos on the web
-
-* Search for photos on the web
-* Display photos
-
-Using:
-* Search engine
-
 ## Lights
 
 Status: DONE Partially in Pia
@@ -154,3 +134,23 @@ Device types:
 * Kodi
 * Samsung smart TV
 * ChromeCast, Android TV
+
+## Photos
+
+### Personal photos
+
+* Search for local photos
+  * within a date range: `In Febuary`
+* Show the photos, in a scrollable list
+* Open the photos app
+
+Using:
+* Photos on your device
+
+### Photos on the web
+
+* Search for photos on the web
+* Display photos
+
+Using:
+* Search engine
