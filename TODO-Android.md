@@ -45,3 +45,39 @@ Create widget that can be placed on the home screen, similar to weather, clock o
 * Show a notification, so that the app stays active and can react to the volume button, even when the user uses other apps, and even if the phone is in standby.
   * The notification can show the state of the assistant, to make it useful for the user.
 * Test that this works on various phones.
+
+## LLM
+
+* See section AI | LLM speed
+* Run the chosen model on Android
+
+## Speech recognition
+
+* Run Mozilla DeepSpeech on Android
+* Test speed, must be real time speed. If that's true:
+* The speech recognition can be done in real time while the user is speaking, so the result can be ready 100ms-200ms after the voice stopped.
+
+### Mitigation
+
+* For very old phones: Online speech recognition
+
+## Speech generation
+
+* Find variants of Mozilla's TTS models (various GANs)
+  * https://github.com/mozilla/TTS/wiki/Released-Models
+  * https://github.com/mozilla/TTS/issues/221
+  * https://github.com/erogol/WaveRNN
+  * There are more, find them
+  * Ask erogol
+* MyCroft Mimic2
+  * https://github.com/MycroftAI/mimic2
+* MaryTTS
+  * Very fast, but bad quality
+* Test which one works well and is the fastest
+* Run it on Android
+
+### Mitigation
+
+* Show result visually on display immediately, and delayed per voice once generated
+* Use MaryTTS (fast, bad quality)
+* Online speech generation
