@@ -7,6 +7,13 @@ Status: DONE Prototype
 * Show time
 * Stop watch
 
+## Reminder
+
+Status: DONE in Pia
+Say:
+* `Remind me in 20 minutes to take the cake out of the oven`
+* Later: `Remind me of this tomorrow`, whereas `this` is the web page you're looking at right now
+
 ## Shopping list and TODO list
 
 Status: DONE Prototype
