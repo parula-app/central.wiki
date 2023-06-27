@@ -2,6 +2,8 @@
 
 Together, let's build a digital assistant that works for us.
 
+Parula is [private](https://github.com/parula-app/central/wiki/Qualities#private), [powerful](https://github.com/parula-app/central/wiki/Qualities#powerful), [open](https://github.com/parula-app/central/wiki/Qualities#open) and free.
+
 # TODO
 Here's how you can help:
 * [AI developers](https://github.com/parula-app/central/wiki/TODO-AI)
