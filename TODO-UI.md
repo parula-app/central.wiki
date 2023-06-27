@@ -90,3 +90,12 @@ Status: DONE Partially in Pia
 * Voice control: Parula accepts voice commands to control devices connected to the smart home central
 * UI: Parula shows a virtual representation of your house, and the smart devices in each room, shows their state, and allows to change them
 * (Later) Information input: Changes in the smart devices are pushed from the smart home central into Parula, allowing automation on the Parula side. Parula allows to create routines using simple voice commands like: "When I come home, turn on the light in the hall way and the living room."
+
+## TV
+
+Control your TV with voice.
+
+Device types:
+* Kodi
+* Samsung smart TV
+* ChromeCast, Android TV
